@@ -1,1 +1,1 @@
-Customers
+A client base. A client may contain phone, email, VK id and small description.
