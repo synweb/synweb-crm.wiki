@@ -2,7 +2,7 @@ Welcome to the synweb-crm wiki!
 
 ***
 
-Customers
+[Customers](Customers)
 
 Deals
 
